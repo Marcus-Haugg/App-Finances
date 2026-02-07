@@ -1,0 +1,237 @@
+.home-view {
+    padding-bottom: var(--space-xl);
+}
+
+.home-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-lg);
+}
+
+.home-title {
+    font-size: var(--text-xl);
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.notification-icon {
+    width: 24px;
+    height: 24px;
+    color: var(--text-muted);
+    /* Should be icon */
+}
+
+/* Balance Card - Green */
+.balance-card {
+    background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+    color: white;
+    margin-bottom: var(--space-lg);
+    position: relative;
+    overflow: hidden;
+    border: none;
+}
+
+/* Subtle decoration */
+.balance-card::after {
+    content: '';
+    position: absolute;
+    top: -20%;
+    right: -10%;
+    width: 150px;
+    height: 150px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.balance-label {
+    font-size: var(--text-sm);
+    opacity: 0.9;
+    font-weight: 500;
+    display: block;
+    margin-bottom: var(--space-xs);
+}
+
+.balance-amount {
+    font-size: var(--text-3xl);
+    font-weight: 800;
+    letter-spacing: -0.025em;
+}
+
+/* Summary Grid for Income/Expense */
+.summary-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+    margin-bottom: var(--space-lg);
+}
+
+.summary-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-md);
+    background-color: var(--surface);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.summary-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.summary-label {
+    font-size: var(--text-sm);
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.summary-value {
+    font-size: var(--text-lg);
+    font-weight: 700;
+    margin-top: 2px;
+}
+
+.summary-icon-container {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.summary-icon-container.income {
+    background-color: var(--primary-light);
+    color: var(--primary);
+}
+
+.summary-icon-container.expense {
+    background-color: var(--danger-light);
+    color: var(--danger);
+}
+
+/* Economy/Chart Section */
+.economy-card {
+    margin-bottom: var(--space-lg);
+}
+
+.economy-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-md);
+}
+
+.economy-value {
+    color: var(--info);
+    font-weight: 700;
+}
+
+/* Chart Placeholder */
+.chart-container {
+    height: 150px;
+    background-color: var(--background);
+    /* Light gray placeholder for now */
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    padding: var(--space-sm);
+    gap: var(--space-sm);
+}
+
+.chart-bar {
+    flex: 1;
+    background-color: var(--info);
+    border-radius: 4px 4px 0 0;
+    opacity: 0.2;
+}
+
+.chart-bar.active {
+    opacity: 1;
+}
+
+/* Transactions List */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-md);
+}
+
+.section-title {
+    font-size: var(--text-lg);
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.see-all {
+    font-size: var(--text-sm);
+    color: var(--primary);
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.transaction-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.transaction-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-md);
+    border-radius: var(--radius-lg);
+}
+
+.t-left {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.t-icon {
+    width: 40px;
+    height: 40px;
+    background-color: var(--background);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.t-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.t-category {
+    font-weight: 600;
+    font-size: var(--text-base);
+    color: var(--text-main);
+}
+
+.t-date {
+    font-size: var(--text-xs);
+    color: var(--text-muted);
+}
+
+.t-amount {
+    font-weight: 700;
+    font-size: var(--text-base);
+}
+
+.t-amount.expense {
+    color: var(--danger);
+}
+
+.t-amount.income {
+    color: var(--primary);
+    /* Green */
+}

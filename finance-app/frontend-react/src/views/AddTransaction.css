@@ -1,0 +1,164 @@
+.add-transaction-view {
+    padding-bottom: var(--space-xl);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.at-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: var(--space-lg);
+    gap: var(--space-sm);
+}
+
+.back-btn {
+    padding: 8px;
+    border-radius: var(--radius-md);
+    color: var(--text-main);
+    background: var(--surface);
+    box-shadow: var(--shadow-sm);
+}
+
+.at-title {
+    font-size: var(--text-lg);
+    font-weight: 600;
+    color: var(--text-main);
+    flex: 1;
+    text-align: center;
+    margin-right: 32px;
+    /* Balance back btn */
+}
+
+/* Segmented Control / Toggle */
+.type-toggle {
+    display: flex;
+    background-color: var(--background);
+    /* Light gray track */
+    padding: 4px;
+    border-radius: var(--radius-lg);
+    /* Rounded tabs */
+    margin-bottom: var(--space-xl);
+    position: relative;
+}
+
+.type-btn {
+    flex: 1;
+    padding: var(--space-sm);
+    text-align: center;
+    border-radius: var(--radius-md);
+    color: var(--text-muted);
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    z-index: 1;
+}
+
+.type-btn.active {
+    background-color: var(--surface);
+    color: var(--text-main);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    font-weight: 600;
+}
+
+/* Apply specific colors when active */
+.type-btn.active.income {
+    color: var(--primary);
+    /* Green text */
+    /* Optional: Green background tint */
+    /* background-color: var(--primary-light); */
+}
+
+.type-btn.active.expense {
+    color: var(--danger);
+    /* Red text */
+}
+
+/* Amount Input */
+.amount-section {
+    background-color: var(--surface);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    margin-bottom: var(--space-lg);
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+}
+
+.amount-label {
+    display: block;
+    font-size: var(--text-sm);
+    color: var(--text-muted);
+    margin-bottom: var(--space-sm);
+}
+
+.amount-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: var(--space-xs);
+    margin: 0 auto;
+    max-width: 80%;
+    transition: border-color 0.2s;
+}
+
+.amount-wrapper:focus-within {
+    border-color: var(--primary);
+}
+
+.currency-symbol {
+    font-size: var(--text-xl);
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-right: var(--space-xs);
+}
+
+.amount-input {
+    font-size: 2.5rem;
+    font-weight: 700;
+    width: 100%;
+    border: none;
+    background: transparent;
+    color: var(--text-main);
+    text-align: left;
+    /* Remove number arrows */
+    -moz-appearance: textfield;
+}
+
+.amount-input::-webkit-outer-spin-button,
+.amount-input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.amount-input:focus {
+    outline: none;
+}
+
+/* Form Fields */
+.form-section {
+    background-color: var(--surface);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: var(--space-xl);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+/* Save Button */
+.save-btn-container {
+    position: sticky;
+    bottom: 80px;
+    /* Above nav */
+    padding: 0 var(--space-md);
+    z-index: 10;
+}
+
+@media (min-width: 768px) {
+    .save-btn-container {
+        position: static;
+        padding: 0;
+    }
+}

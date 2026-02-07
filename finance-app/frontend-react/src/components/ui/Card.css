@@ -1,0 +1,32 @@
+.card {
+    background-color: var(--surface);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    /* Softer shadow */
+    padding: var(--space-lg);
+    border: none;
+    /* Removed border */
+    transition: var(--transition);
+}
+
+.card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.card-header {
+    margin-bottom: var(--space-md);
+    /* Removed border-bottom for cleaner look unless necessary */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-title {
+    font-size: var(--text-lg);
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.card-body {
+    /* Default body styles */
+}

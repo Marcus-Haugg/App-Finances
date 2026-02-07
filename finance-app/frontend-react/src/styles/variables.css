@@ -1,0 +1,80 @@
+:root {
+    /* Colors - UI Match Palette */
+    /* Green for Primary/Success/Income */
+    --primary: #22c55e;
+    /* Green 500 */
+    --primary-hover: #16a34a;
+    /* Green 600 */
+    --primary-light: #dcfce7;
+    /* Green 100 */
+
+    /* Red for Danger/Expense */
+    --danger: #ef4444;
+    /* Red 500 */
+    --danger-hover: #dc2626;
+    /* Red 600 */
+    --danger-light: #fee2e2;
+    /* Red 100 */
+
+    /* Neutrals */
+    --background: #f8fafc;
+    /* Slate 50/Gray 50 - Very light gray bg */
+    --surface: #ffffff;
+    --text-main: #1e293b;
+    /* Slate 800 */
+    --text-muted: #64748b;
+    /* Slate 500 */
+    --border: #e2e8f0;
+    /* Slate 200 */
+
+    /* Other */
+    --secondary: #6366f1;
+    /* Indigo (Leisure/Other) - kept as secondary accent */
+    --warning: #f59e0b;
+    /* Amber */
+    --info: #3b82f6;
+    /* Blue */
+
+    /* Spacing */
+    --space-xs: 0.25rem;
+    --space-sm: 0.5rem;
+    --space-md: 1rem;
+    --space-lg: 1.5rem;
+    --space-xl: 2rem;
+
+    /* Typography */
+    --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+    --text-xs: 0.75rem;
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-lg: 1.125rem;
+    --text-xl: 1.25rem;
+    --text-2xl: 1.5rem;
+    --text-3xl: 2rem;
+    --text-4xl: 3rem;
+
+    /* Radius & Shadow */
+    --radius-sm: 0.375rem;
+    /* 6px */
+    --radius-md: 0.75rem;
+    /* 12px */
+    --radius-lg: 1rem;
+    /* 16px */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.05), 0 4px 6px -4px rgb(0 0 0 / 0.05);
+    --transition: all 0.2s ease-in-out;
+}
+
+[data-theme='dark'] {
+    --background: #0f172a;
+    /* Slate 900 */
+    --surface: #1e293b;
+    /* Slate 800 */
+    --text-main: #f8fafc;
+    /* Slate 50 */
+    --text-muted: #94a3b8;
+    /* Slate 400 */
+    --border: #334155;
+    /* Slate 700 */
+}
